@@ -1,0 +1,38 @@
+body {
+  background: linear-gradient(135deg, #f06, #4a90e2);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.player {
+  margin: 40px auto;
+  max-width: 600px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#playlist {
+  list-style: none;
+  padding: 0;
+}
+
+#playlist li {
+  margin: 8px 0;
+  cursor: pointer;
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#playlist li:hover {
+  background: rgba(255,255,255,0.3);
+}
