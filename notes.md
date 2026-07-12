@@ -1,1 +1,36 @@
-This project is a smart music player developed using JavaScript that organizes songs based on their language. Each song is stored as an object containing its filename and language tag. When a user selects a song, the player automatically groups playback by the selected song's language and continues playing all songs in that category before switching to the remaining languages. The application uses JavaScript arrays, objects, DOM manipulation, event listeners, array methods (forEach, filter, and map), and the HTML Audio API to provide an organized and intelligent music playback experience.
+# 🎵 SONGASM - Music Player
+
+## Project Overview
+SONGASM is a simple music player built using HTML, CSS, and JavaScript. It allows users to play songs from a playlist with automatic playback based on language categories.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## Features
+- Play songs from a playlist
+- Automatic playback of the next song
+- Language-based song grouping (Tamil, Hindi, English)
+- Simple and responsive user interface
+
+## React Practice
+To begin learning React, I created a separate `react_search` folder inside this repository.
+
+### React Concepts Practiced
+- Functional Components
+- `useState` Hook
+- Search functionality
+- Language filtering
+- Rendering lists using `map()`
+- Filtering data with `filter()`
+
+## Purpose
+The React folder was added purely for learning and practicing React fundamentals while keeping the original JavaScript project unchanged.
+
+## Future Improvements
+- Convert the complete music player into React
+- Add Favorites
+- Shuffle and Repeat
+- Dark/Light Theme
+- Responsive improvements
